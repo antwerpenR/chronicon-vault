@@ -1,0 +1,43 @@
+# === Private source materials ===
+*.docx
+*.pdf
+*.txt
+__UserDoc.md
+
+# === Private tooling / generation scripts ===
+python/
+.venv/
+__pycache__/
+*.py
+requirements.txt
+
+# === Obsidian workspace and UI state ===
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/backlink.json
+.obsidian/appearance.json
+.obsidian/app.json
+.obsidian/hotkeys.json
+.obsidian/core-plugins.json
+.obsidian/plugins/obsidian-git/data.json
+.obsidian/trash/
+.trash/
+
+# === Obsidian caches and sync ===
+.obsidian/cache/
+.obsidian/sync/
+
+# === Plugin binaries (each user installs from Community Plugins) ===
+.obsidian/plugins/**/main.js
+.obsidian/plugins/**/styles.css
+.obsidian/plugins/**/manifest.json
+
+# === Operating system / editor artifacts ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
